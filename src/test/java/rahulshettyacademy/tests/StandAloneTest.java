@@ -18,6 +18,7 @@ import rahulshettyacademy.pageobjects.LandingPage;
 public class StandAloneTest {
 
 	public static void main(String[] args) {
+	//new comments were added
 		String productName = "ZARA COAT 3";
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
